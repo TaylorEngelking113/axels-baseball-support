@@ -1,0 +1,25 @@
+---
+layout: page
+title: Privacy Policy
+permalink: /privacy.html
+---
+
+# Privacy Policy for Roll and Smash
+
+*Formerly Axel's Baseball Game. Last updated: October 12, 2026.*
+
+Roll and Smash does not collect personal information. Nothing you do in the app is sent to the developer or to any developer-run server, and the app contains no ads, analytics or tracking.
+
+**On your device.** Your saved games, credits, store items, cards, stats and settings are stored only on your device.
+
+**Friends Pass purchases.** Purchases and subscriptions are processed entirely by Apple. The app checks your subscription status on your device through Apple's StoreKit. It never sees your payment details. See [Apple's privacy policy](https://www.apple.com/legal/privacy/). You can manage or cancel a subscription at any time in your device's Settings → Apple ID → Subscriptions.
+
+**Game Center.** If you sign in to Game Center, Apple handles your scores, achievements and leaderboard entries under Apple's privacy policy.
+
+**WiFi games.** WiFi multiplayer connects directly to a nearby device on your local network. During the game, it shares only your device's display name and the game moves with that device. Nothing goes over the internet.
+
+**Notifications.** Daily bonus reminders are scheduled on your device. No push server is involved.
+
+**Children.** Roll and Smash collects no personal information from anyone, including children.
+
+**Contact.** Questions? Email [taylorengelking113@gmail.com](mailto:taylorengelking113@gmail.com).
