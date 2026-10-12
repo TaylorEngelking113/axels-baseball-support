@@ -18,6 +18,8 @@ Roll and Smash does not collect personal information. Nothing you do in the app 
 
 **WiFi games.** WiFi multiplayer connects directly to a nearby device on your local network. During the game, it shares only your device's display name and the game moves with that device. Nothing goes over the internet.
 
+**Bug reports.** Report a Bug in Settings opens an email in your own mail app, addressed to the developer. Nothing is sent unless you choose to send it. The email contains what you typed and, only if you leave those options on, your device model, iOS version, app version and the current game's score. It is used only to fix the problem and is not shared.
+
 **Notifications.** Daily bonus reminders are scheduled on your device. No push server is involved.
 
 **Children.** Roll and Smash collects no personal information from anyone, including children.
