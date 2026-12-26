@@ -9,6 +9,4 @@ From the home screen, tap **New Single Player** or **New VS Game**.
 **App crashes or odd behavior?**  
 Please include your iPhone model and iOS version in your email.
 
-
-
-
+© 2026 Pocket Stomp Games

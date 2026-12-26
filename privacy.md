@@ -6,7 +6,7 @@ permalink: /privacy.html
 
 # Privacy Policy for Roll and Smash
 
-*Formerly Axel's Baseball Game. Last updated: October 12, 2026.*
+*Last updated: October 12, 2026.*
 
 Roll and Smash does not collect personal information. Nothing you do in the app is sent to the developer or to any developer-run server, and the app contains no ads, analytics or tracking.
 
